@@ -1,0 +1,1408 @@
+cvat_server  | wait-for-it: waiting for cvat_db:5432 without a timeout
+cvat_server  | wait-for-it: cvat_db:5432 is available after 0 seconds
+cvat_server  | Operations to perform:
+cvat_server  |   Apply all migrations: account, admin, auth, authtoken, consensus, contenttypes, dataset_repo, db, django_rq, engine, iam, organizations, quality_control, sessions, sites, socialaccount, webhooks
+cvat_server  | Running migrations:
+cvat_server  |   No migrations to apply.
+cvat_server  | wait-for-it: waiting for cvat_redis_inmem:6379 without a timeout
+cvat_server  | wait-for-it: cvat_redis_inmem:6379 is available after 0 seconds
+cvat_server  | No migrations to apply
+cvat_server  | Processing queue import...
+cvat_server  | Processing queue export...
+cvat_server  | Processing queue annotation...
+cvat_server  | Processing queue webhooks...
+cvat_server  | Processing queue notifications...
+cvat_server  | Processing queue quality_reports...
+cvat_server  | Processing queue cleaning...
+cvat_server  | Job clean_up_sessions is unchanged
+cvat_server  | Job cron_export_cache_directory_cleanup is unchanged
+cvat_server  | Job cron_tmp_directory_cleanup is unchanged
+cvat_server  | Processing queue chunks...
+cvat_server  | Processing queue consensus...
+cvat_server  | 
+cvat_server  | 165 static files copied to '/home/django/static'.
+cvat_server  | wait-for-it: waiting for cvat_db:5432 without a timeout
+cvat_server  | wait-for-it: cvat_db:5432 is available after 0 seconds
+cvat_server  | waiting for migrations to complete...
+cvat_server  | wait-for-it: waiting for cvat_redis_inmem:6379 without a timeout
+cvat_server  | wait-for-it: cvat_redis_inmem:6379 is available after 0 seconds
+cvat_server  | waiting for Redis migrations to complete...
+cvat_server  | 2025-04-11 07:04:47,058 INFO Creating socket unix:///tmp/uvicorn.sock
+cvat_server  | 2025-04-11 07:04:47,058 INFO Closing socket unix:///tmp/uvicorn.sock
+cvat_server  | 2025-04-11 07:04:47,060 INFO RPC interface 'supervisor' initialized
+cvat_server  | 2025-04-11 07:04:47,060 CRIT Server 'unix_http_server' running without any HTTP authentication checking
+cvat_server  | 2025-04-11 07:04:47,060 INFO supervisord started with pid 1
+cvat_server  | 2025-04-11 07:04:48,063 INFO spawned: 'clamav_update' with pid 829
+cvat_server  | 2025-04-11 07:04:48,065 INFO spawned: 'nginx-0' with pid 830
+cvat_server  | 2025-04-11 07:04:48,068 INFO spawned: 'smokescreen' with pid 831
+cvat_server  | 2025-04-11 07:04:48,068 INFO Creating socket unix:///tmp/uvicorn.sock
+cvat_server  | 2025-04-11 07:04:48,070 DEBG fd 20 closed, stopped monitoring <PInputDispatcher at 129196676915232 for <Subprocess at 129196676494192 with name uvicorn-0 in state STARTING> (stdin)>
+cvat_server  | 2025-04-11 07:04:48,070 INFO spawned: 'uvicorn-0' with pid 832
+cvat_server  | 2025-04-11 07:04:48,072 DEBG fd 24 closed, stopped monitoring <PInputDispatcher at 129196676915808 for <Subprocess at 129196676494048 with name uvicorn-1 in state STARTING> (stdin)>
+cvat_server  | 2025-04-11 07:04:48,074 INFO spawned: 'uvicorn-1' with pid 833
+cvat_server  | 2025-04-11 07:04:48,074 DEBG fd 7 closed, stopped monitoring <POutputDispatcher at 129196676488576 for <Subprocess at 129196676488480 with name clamav_update in state STARTING> (stdout)>
+cvat_server  | 2025-04-11 07:04:48,074 DEBG fd 9 closed, stopped monitoring <POutputDispatcher at 129196676913648 for <Subprocess at 129196676488480 with name clamav_update in state STARTING> (stderr)>
+cvat_server  | 2025-04-11 07:04:48,074 INFO exited: clamav_update (exit status 0; expected)
+cvat_server  | 2025-04-11 07:04:48,075 DEBG received SIGCHLD indicating a child quit
+cvat_server  | 2025-04-11 07:04:48,076 DEBG 'nginx-0' stderr output:
+cvat_server  | nginx: [alert] could not open error log file: open() "/var/log/nginx/error.log" failed (13: Permission denied)
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,084 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_db:5432 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,084 DEBG 'smokescreen' stderr output:
+cvat_server  | {"level":"info","msg":"starting","time":"2025-04-11T07:04:48Z"}
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,088 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_db:5432 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,089 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: cvat_db:5432 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,093 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: cvat_db:5432 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,099 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_redis_inmem:6379 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,100 DEBG fd 14 closed, stopped monitoring <POutputDispatcher at 129196676913888 for <Subprocess at 129196676493472 with name nginx-0 in state STARTING> (stderr)>
+cvat_server  | 2025-04-11 07:04:48,102 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_redis_inmem:6379 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,104 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: cvat_redis_inmem:6379 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,109 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: cvat_redis_inmem:6379 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,120 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_redis_ondisk:6666 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,121 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: waiting for cvat_redis_ondisk:6666 without a timeout
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,134 DEBG 'uvicorn-0' stderr output:
+cvat_server  | wait-for-it: cvat_redis_ondisk:6666 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:48,135 DEBG 'uvicorn-1' stderr output:
+cvat_server  | wait-for-it: cvat_redis_ondisk:6666 is available after 0 seconds
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:49,136 INFO success: nginx-0 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+cvat_server  | 2025-04-11 07:04:49,136 INFO success: smokescreen entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+cvat_server  | 2025-04-11 07:04:49,136 INFO success: uvicorn-0 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+cvat_server  | 2025-04-11 07:04:49,136 INFO success: uvicorn-1 entered RUNNING state, process has stayed up for > than 1 seconds (startsecs)
+cvat_server  | 2025-04-11 07:04:51,751 DEBG 'uvicorn-0' stderr output:
+cvat_server  | INFO:     Started server process [832]
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:51,751 DEBG 'uvicorn-0' stderr output:
+cvat_server  | INFO:     Waiting for application startup.
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:51,751 DEBG 'uvicorn-0' stderr output:
+cvat_server  | INFO:     ASGI 'lifespan' protocol appears unsupported.
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:51,751 DEBG 'uvicorn-0' stderr output:
+cvat_server  | INFO:     Application startup complete.
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:51,752 DEBG 'uvicorn-0' stderr output:
+cvat_server  | INFO:     Uvicorn running on socket /tmp/uvicorn.sock (Press CTRL+C to quit)
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,049 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:04:52,044] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,057 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:04:52,056] ERROR health-check: unknown error: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/home/django/cvat/apps/health/backends.py", line 21, in check_status
+cvat_server  |     response.raise_for_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/requests/models.py", line 1024, in raise_for_status
+cvat_server  |     raise HTTPError(http_error_msg, response=self)
+cvat_server  | requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | 
+cvat_server  | During handling of the above exception, another exception occurred:
+cvat_server  | 
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/home/django/cvat/apps/health/backends.py", line 23, in check_status
+cvat_server  |     raise HealthCheckException(str(e))
+cvat_server  | health_check.exceptions.HealthCheckException: unknown error: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,149 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:04:52,149] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,150 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:04:52,150] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,182 DEBG 'uvicorn-1' stderr output:
+cvat_server  | INFO:     Started server process [833]
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,182 DEBG 'uvicorn-1' stderr output:
+cvat_server  | INFO:     Waiting for application startup.
+cvat_server  | INFO:     ASGI 'lifespan' protocol appears unsupported.
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,182 DEBG 'uvicorn-1' stderr output:
+cvat_server  | INFO:     Application startup complete.
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:52,182 DEBG 'uvicorn-1' stderr output:
+cvat_server  | INFO:     Uvicorn running on socket /tmp/uvicorn.sock (Press CTRL+C to quit)
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:55,363 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:04:55,357] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:55,370 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:04:55,369] ERROR health-check: unknown error: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/home/django/cvat/apps/health/backends.py", line 21, in check_status
+cvat_server  |     response.raise_for_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/requests/models.py", line 1024, in raise_for_status
+cvat_server  |     raise HTTPError(http_error_msg, response=self)
+cvat_server  | requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | 
+cvat_server  | During handling of the above exception, another exception occurred:
+cvat_server  | 
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/home/django/cvat/apps/health/backends.py", line 23, in check_status
+cvat_server  |     raise HealthCheckException(str(e))
+cvat_server  | health_check.exceptions.HealthCheckException: unknown error: 500 Server Error: Internal Server Error for url: http://opa:8181/health?bundles
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:55,377 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:04:55,377] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:55,378 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:04:55,377] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:56,935 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:04:56,933] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:58,399 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:04:58,399] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:58,413 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:04:58,413] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:04:58,414 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:04:58,414] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:01,432 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:01,431] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:01,441 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:01,441] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:01,442 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:01,441] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:04,468 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:04,465] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:04,478 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:04,478] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:04,479 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:04,479] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:07,499 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:05:07,498] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:07,510 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:05:07,509] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:07,510 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:05:07,510] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:10,206 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:10,205] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:10,536 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:10,535] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:10,547 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:10,547] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:10,547 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:10,547] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:13,568 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:05:13,566] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:13,580 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:05:13,580] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:13,581 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:05:13,581] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:16,601 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:16,600] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:16,611 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:16,611] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:16,612 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:16,612] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:19,636 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:19,636] ERROR health-check: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.1% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:19,647 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:05:19,647] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:19,648 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:19,647] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:24,786 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:24,786] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:39,280 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:05:39,280] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:05:52,851 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:05:52,851] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:01,564 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:06:01,563] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:13,543 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:06:13,542] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:15,781 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:06:15,781] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:23,025 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:06:23,025] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:30,473 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:06:30,473] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:36,349 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:06:36,348] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:46,793 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:06:46,793] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:06:54,931 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:06:54,931] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:06,421 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:07:06,421] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:13,102 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:07:13,102] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:19,806 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:07:19,805] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:30,163 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:07:30,163] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:36,407 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:07:36,407] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:45,863 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:07:45,863] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:07:50,848 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:07:50,848] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:01,690 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:08:01,689] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:09,569 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:09,568] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:18,153 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:18,153] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:25,183 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:25,183] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:34,089 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:34,089] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:46,172 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:46,171] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:08:59,050 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:08:59,049] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:12,712 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:09:12,711] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:15,960 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:09:15,960] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:27,167 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:09:27,166] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:38,099 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:09:38,098] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:44,472 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:09:44,471] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:09:56,307 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:09:56,307] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:10,415 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:10:10,415] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:22,535 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:10:22,535] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:36,050 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:10:36,050] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:46,068 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:10:46,067] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:49,257 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:10:49,256] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:10:58,848 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:10:58,847] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:07,054 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:07,053] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:16,053 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:11:16,052] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:16,581 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:11:16,581] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:17,184 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:11:17,184] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:17,327 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:17,326] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:17,488 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:17,488] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:17,566 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:17,565] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:26,386 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:11:26,386] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:29,770 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:29,769] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:29,783 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:29,783] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:29,784 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:29,783] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:30,296 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:30,295] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:31,858 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:31,858] INFO:     10.1.6.47:0 - "PATCH /api/jobs/89/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:32,019 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:32,019] INFO:     10.1.6.47:0 - "PATCH /api/jobs/89/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:32,131 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:32,131] INFO:     10.1.6.47:0 - "PATCH /api/jobs/89/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:32,238 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:32,238] INFO:     10.1.6.47:0 - "PATCH /api/jobs/89/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:32,305 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:32,305] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:33,094 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:33,092] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:33,110 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:33,110] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:33,111 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:33,110] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:36,028 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:36,028] INFO:     10.1.6.47:0 - "PATCH /api/jobs/89/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:36,122 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:36,122] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:37,095 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:37,093] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:37,106 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:37,106] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:37,106 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:37,106] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:37,964 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:37,963] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:41,095 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:11:41,093] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:41,108 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:11:41,108] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:41,108 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:11:41,108] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:45,085 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:45,082] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:45,092 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:45,092] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:45,093 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:45,093] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:48,555 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:48,555] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:49,090 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:49,088] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:49,102 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:49,102] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:49,102 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:49,102] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:53,095 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:53,095] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:53,107 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:53,107] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:53,108 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:53,108] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:57,091 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:57,090] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:57,108 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:11:57,108] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:11:57,109 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:11:57,108] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:01,273 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:12:01,271] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:01,283 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:12:01,283] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:01,284 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:01,284] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:02,971 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:02,970] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:05,085 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:12:05,084] ERROR health-check: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | Traceback (most recent call last):
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/backends.py", line 30, in run_check
+cvat_server  |     self.check_status()
+cvat_server  |   File "/opt/venv/lib/python3.10/site-packages/health_check/contrib/psutil/backends.py", line 21, in check_status
+cvat_server  |     raise ServiceWarning(
+cvat_server  | health_check.exceptions.ServiceWarning: warning: a560151ceca9 92.2% disk usage exceeds 90%
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:05,094 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:12:05,094] ERROR django.request: Internal Server Error: /api/server/health/
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:05,095 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:05,095] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 500 Internal Server Error
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:14,544 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:14,543] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:25,956 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:25,956] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:35,120 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:35,119] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:49,856 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:49,855] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:12:58,054 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:12:58,053] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:07,991 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:13:07,990] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:16,104 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:13:16,104] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:29,931 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:13:29,931] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:36,097 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:13:36,096] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:43,496 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:13:43,496] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:49,840 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:13:49,839] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:13:59,540 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:13:59,540] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:14:12,030 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:14:12,030] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:14:18,367 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:14:18,367] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:14:32,918 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:14:32,917] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:14:46,155 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:14:46,155] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:14:52,911 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:14:52,911] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:05,089 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:15:05,089] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:14,278 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:15:14,278] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:25,383 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:15:25,382] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:33,565 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:15:33,565] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:43,916 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:15:43,916] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:15:57,577 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:15:57,576] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:16:09,244 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:16:09,244] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:16:17,758 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:16:17,758] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:16:25,673 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:16:25,673] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:16:32,792 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:16:32,791] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:16:47,535 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:16:47,534] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:01,139 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:17:01,139] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:11,456 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:17:11,455] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:18,968 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:17:18,967] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:33,658 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:17:33,657] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:40,391 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:17:40,390] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:17:53,370 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:17:53,370] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:07,428 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:18:07,428] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:14,074 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:18:14,074] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:26,027 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:18:26,027] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:37,776 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:18:37,775] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:45,739 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:18:45,739] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:18:52,281 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:18:52,280] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:00,491 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:19:00,491] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:12,691 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:19:12,691] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:23,098 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:19:23,097] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:33,431 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:19:33,431] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:44,253 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:19:44,253] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:19:52,091 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:19:52,090] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:02,949 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:20:02,949] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:10,614 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:20:10,614] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:15,553 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:20:15,552] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:19,935 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:20:19,935] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:29,612 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:20:29,611] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:36,200 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:20:36,200] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:48,506 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:20:48,506] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:20:56,284 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:20:56,283] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:04,301 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:04,301] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:11,757 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:11,756] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:17,467 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:21:17,466] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:31,784 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:31,784] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:44,801 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:44,800] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:45,613 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:45,612] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:47,861 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:47,861] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:47,997 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:47,997] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:48,113 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:21:48,113] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:48,196 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:21:48,196] INFO:     10.1.6.47:0 - "PATCH /api/jobs/85/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:48,255 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:48,255] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:54,051 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:54,051] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:21:59,330 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:21:59,329] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:05,864 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:05,864] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:17,589 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:17,589] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:30,563 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:22:30,563] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:36,223 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:36,223] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:43,277 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:43,277] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:51,808 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:51,808] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:52,991 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:52,991] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:53,107 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:53,107] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:53,196 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:53,195] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:53,270 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:53,270] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:53,315 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:53,315] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:22:58,210 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:22:58,210] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:23:12,221 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:23:12,221] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:23:19,905 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:23:19,905] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:23:34,853 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:23:34,853] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:23:41,803 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:23:41,803] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:23:53,508 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:23:53,508] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:02,860 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:02,860] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:12,269 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:12,269] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:18,289 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:18,289] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:30,675 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:30,675] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:43,826 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:43,826] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:45,306 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:45,305] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:45,540 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:24:45,539] WARNING django.request: Unauthorized: /api/users/self
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:45,540 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:45,540] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 401 Unauthorized
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:45,548 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:45,548] INFO:     10.1.6.47:0 - "GET /api/server/about?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:45,964 DEBG 'uvicorn-0' stderr output:
+cvat_server  | /home/django/cvat/apps/engine/views.py: Warning [RequestViewSet]: could not derive type of path parameter "id" because it is untyped and obtaining queryset from the viewset failed. Consider adding a type to the path (e.g. <int:id>) or annotating the parameter type with @extend_schema. Defaulting to "string".
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:46,097 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:46,096] INFO:     10.1.6.47:0 - "GET /api/schema/?scheme=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:46,098 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:24:46,097] WARNING django.request: Not Found: /api/user-agreements
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:46,098 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:46,098] INFO:     10.1.6.47:0 - "GET /api/user-agreements?org= HTTP/1.0" 404 Not Found
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:49,505 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:49,505] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,617 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:51,616] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,957 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:24:51,956] WARNING django.request: Unauthorized: /api/users/self
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,957 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:51,957] INFO:     10.1.6.47:0 - "GET /api/server/about?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,957 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:51,957] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 401 Unauthorized
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,981 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:24:51,981] WARNING django.request: Not Found: /api/user-agreements
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:51,990 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:51,990] INFO:     10.1.6.47:0 - "GET /api/user-agreements?org= HTTP/1.0" 404 Not Found
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:52,152 DEBG 'uvicorn-0' stderr output:
+cvat_server  | /home/django/cvat/apps/engine/views.py: Warning [RequestViewSet]: could not derive type of path parameter "id" because it is untyped and obtaining queryset from the viewset failed. Consider adding a type to the path (e.g. <int:id>) or annotating the parameter type with @extend_schema. Defaulting to "string".
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:52,267 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:24:52,267] INFO:     10.1.6.47:0 - "GET /api/schema/?scheme=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:24:58,376 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:24:58,375] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,371 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:04,371] INFO:     10.1.6.47:0 - "POST /api/auth/login?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,455 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:04,455] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,520 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:04,520] INFO:     10.1.6.47:0 - "GET /api/server/plugins?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,522 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:04,522] INFO:     10.1.6.47:0 - "GET /api/server/annotation/formats?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,524 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:04,524] INFO:     10.1.6.47:0 - "GET /api/requests?org=&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,566 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:04,566] INFO:     10.1.6.47:0 - "GET /api/invitations?page=1&filter=%7B%22and%22:[%7B%22%3D%3D%22:[%7B%22var%22:%22user_id%22%7D,%2231%22]%7D,+%7B%22%3D%3D%22:[%7B%22var%22:%22accepted%22%7D,false]%7D]%7D&page_size=11 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,637 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:04,637] INFO:     10.1.6.47:0 - "GET /api/tasks?org=&page=1&page_size=10 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,661 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:04,661] INFO:     10.1.6.47:0 - "GET /api/organizations?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:04,675 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:04,675] INFO:     10.1.6.47:0 - "GET /api/lambda/requests?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:11,819 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:11,819] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,056 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,056] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,075 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,075] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,120 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:25:18,119] WARNING django.request: Not Found: /api/user-agreements
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,120 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,120] INFO:     10.1.6.47:0 - "GET /api/user-agreements?org= HTTP/1.0" 404 Not Found
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,139 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,139] INFO:     10.1.6.47:0 - "GET /api/server/about?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,141 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,140] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,314 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,314] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,354 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,354] INFO:     10.1.6.47:0 - "GET /api/server/annotation/formats?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,372 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,372] INFO:     10.1.6.47:0 - "GET /api/invitations?page=1&filter=%7B%22and%22:[%7B%22%3D%3D%22:[%7B%22var%22:%22user_id%22%7D,%2231%22]%7D,+%7B%22%3D%3D%22:[%7B%22var%22:%22accepted%22%7D,false]%7D]%7D&page_size=11 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,456 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,456] INFO:     10.1.6.47:0 - "GET /api/server/plugins?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,457 DEBG 'uvicorn-1' stderr output:
+cvat_server  | /home/django/cvat/apps/engine/views.py: Warning [RequestViewSet]: could not derive type of path parameter "id" because it is untyped and obtaining queryset from the viewset failed. Consider adding a type to the path (e.g. <int:id>) or annotating the parameter type with @extend_schema. Defaulting to "string".
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,488 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,488] INFO:     10.1.6.47:0 - "GET /api/organizations?org=&filter=%7B%22and%22:[%7B%22%3D%3D%22:[%7B%22var%22:%22slug%22%7D,%22giaothong%22]%7D]%7D HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,602 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,602] INFO:     10.1.6.47:0 - "GET /api/schema/?scheme=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,609 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,609] INFO:     10.1.6.47:0 - "GET /api/requests?org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,768 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,768] INFO:     10.1.6.47:0 - "GET /api/organizations?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,839 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,839] INFO:     10.1.6.47:0 - "GET /api/tasks?org=giaothong&page=1&page_size=10 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,914 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:18,914] INFO:     10.1.6.47:0 - "GET /api/lambda/requests?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:18,939 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:18,939] INFO:     10.1.6.47:0 - "GET /api/tasks/68/preview?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,249 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,249] INFO:     10.1.6.47:0 - "GET /api/lambda/requests?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,251 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,250] INFO:     10.1.6.47:0 - "GET /api/tasks/68 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,308 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,308] INFO:     10.1.6.47:0 - "GET /api/labels?task_id=68&org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,378 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,377] INFO:     10.1.6.47:0 - "GET /api/jobs?task_id=68&org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,484 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:25:23,483] WARNING django.request: Forbidden: /api/projects/6
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,484 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,484] INFO:     10.1.6.47:0 - "GET /api/projects/6 HTTP/1.0" 403 Forbidden
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,493 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:23,493] INFO:     10.1.6.47:0 - "GET /api/users?org=giaothong&id=31 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:23,494 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:23,494] INFO:     10.1.6.47:0 - "GET /api/users?org=giaothong&limit=10&is_active=true HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:24,072 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:24,072] INFO:     10.1.6.47:0 - "GET /api/users?org=giaothong&search=vhviet&limit=10&is_active=true HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:28,152 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:28,151] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:35,502 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:35,502] INFO:     10.1.6.47:0 - "GET /api/jobs?org=giaothong&page=1&page_size=12 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:35,581 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:35,580] INFO:     10.1.6.47:0 - "GET /api/jobs/66/preview?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:35,795 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:35,794] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,259 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:36,258] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,287 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:36,286] INFO:     10.1.6.47:0 - "GET /api/jobs/66 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,356 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:36,356] INFO:     10.1.6.47:0 - "GET /api/labels?job_id=66&org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,408 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:36,407] INFO:     10.1.6.47:0 - "GET /api/jobs?org=giaothong&type=ground_truth&task_id=68&page_size=12 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,506 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:36,505] INFO:     10.1.6.47:0 - "GET /api/jobs/66/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,558 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:25:36,558] INFO cvat.apps.engine.cache: Starting to prepare chunk: key segment_66_chunk_0_0
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,826 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:36,826] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,921 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:36,920] INFO:     10.1.6.47:0 - "PATCH /api/jobs/88/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:36,962 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:36,962] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:37,868 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:25:37,867] INFO cvat.apps.engine.cache: Ending to prepare chunk: key segment_66_chunk_0_0
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:38,352 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:38,352] INFO:     10.1.6.47:0 - "GET /api/jobs/66/data?org=giaothong&quality=compressed&type=chunk&index=0 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:40,144 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:25:40,144] INFO:     10.1.6.47:0 - "GET /api/jobs/66/annotations?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:40,405 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:40,405] INFO:     10.1.6.47:0 - "GET /api/issues?job_id=66&org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:40,452 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:40,452] INFO:     10.1.6.47:0 - "GET /api/comments?job_id=66&org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:46,489 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:46,488] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:25:57,330 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:25:57,329] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:11,345 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:26:11,345] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:18,165 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:26:18,164] INFO cvat.apps.engine.cache: Starting to prepare chunk: key segment_66_chunk_1_0
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:18,214 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:26:18,214] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:21,594 DEBG 'uvicorn-1' stderr output:
+cvat_server  | [2025-04-11 07:26:21,594] INFO cvat.apps.engine.cache: Ending to prepare chunk: key segment_66_chunk_1_0
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:21,769 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:26:21,769] INFO:     10.1.6.47:0 - "GET /api/jobs/66/data?org=giaothong&quality=compressed&type=chunk&index=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:28,098 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:26:28,098] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:39,131 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:26:39,131] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:48,363 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:26:48,362] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:26:50,449 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:26:50,448] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:02,354 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:27:02,354] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:15,882 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:27:15,881] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:27,463 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:27:27,463] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:37,273 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:27:37,273] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:48,998 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:27:48,998] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:27:54,958 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:27:54,957] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:09,105 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:28:09,104] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:16,747 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:28:16,746] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:18,402 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:28:18,402] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:27,766 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:28:27,766] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:37,881 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:28:37,881] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:45,850 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:28:45,849] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:28:57,859 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:28:57,859] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:09,753 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:29:09,753] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:23,269 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:29:23,269] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:36,750 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:29:36,750] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:45,723 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:29:45,723] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:48,542 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:29:48,542] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:29:51,842 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:29:51,842] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:00,353 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:30:00,352] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:09,295 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:30:09,295] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:23,513 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:30:23,512] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:30,381 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:30:30,381] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:41,193 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:30:41,193] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:30:52,087 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:30:52,087] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:06,466 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:06,466] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:19,707 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:19,707] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:20,397 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:20,396] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:29,948 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:29,948] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:40,345 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:40,345] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:31:48,504 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:31:48,503] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:01,664 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:01,664] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:08,837 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:08,837] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:11,672 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:11,672] INFO:     10.1.6.47:0 - "GET /api/server/health/?format=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:11,693 DEBG 'uvicorn-0' stderr output:
+cvat_server  | [2025-04-11 07:32:11,692] WARNING django.request: Not Found: /api/user-agreements
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:11,693 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:11,693] INFO:     10.1.6.47:0 - "GET /api/user-agreements?org= HTTP/1.0" 404 Not Found
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:11,695 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:11,695] INFO:     10.1.6.47:0 - "GET /api/server/about?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:11,784 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:11,784] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,147 DEBG 'uvicorn-0' stderr output:
+cvat_server  | /home/django/cvat/apps/engine/views.py: Warning [RequestViewSet]: could not derive type of path parameter "id" because it is untyped and obtaining queryset from the viewset failed. Consider adding a type to the path (e.g. <int:id>) or annotating the parameter type with @extend_schema. Defaulting to "string".
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,258 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:12,257] INFO:     10.1.6.47:0 - "GET /api/users/self?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,265 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:12,265] INFO:     10.1.6.47:0 - "GET /api/schema/?scheme=json&org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,294 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:12,294] INFO:     10.1.6.47:0 - "GET /api/server/annotation/formats?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,296 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:12,296] INFO:     10.1.6.47:0 - "GET /api/server/plugins?org= HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,301 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:12,301] INFO:     10.1.6.47:0 - "GET /api/invitations?page=1&filter=%7B%22and%22:[%7B%22%3D%3D%22:[%7B%22var%22:%22user_id%22%7D,%223%22]%7D,+%7B%22%3D%3D%22:[%7B%22var%22:%22accepted%22%7D,false]%7D]%7D&page_size=11 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,307 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:12,307] INFO:     10.1.6.47:0 - "GET /api/organizations?org=&filter=%7B%22and%22:[%7B%22%3D%3D%22:[%7B%22var%22:%22slug%22%7D,%22giaothong%22]%7D]%7D HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,455 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:12,454] INFO:     10.1.6.47:0 - "GET /api/organizations?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,462 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:12,462] INFO:     10.1.6.47:0 - "GET /api/requests?org=giaothong&page_size=500&page=1 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,482 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:12,482] INFO:     10.1.6.47:0 - "GET /api/projects?org=giaothong&page=1&page_size=12 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:12,803 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:12,803] INFO:     10.1.6.47:0 - "GET /api/projects/4/preview?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:13,088 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:13,088] INFO:     10.1.6.47:0 - "GET /api/projects/6/preview?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:21,337 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:21,336] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:35,622 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:35,622] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:44,431 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:44,431] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:50,552 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:32:50,552] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:32:56,224 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:32:56,224] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:10,824 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:10,824] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:13,865 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:13,865] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:14,773 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:14,773] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:14,859 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:14,859] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:14,955 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:14,955] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:14,992 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:14,992] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:15,048 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:15,047] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66 HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:17,477 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:17,476] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:28,733 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:28,733] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:39,657 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:39,657] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:41,245 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:33:41,244] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:41,489 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:41,489] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:41,569 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:41,568] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:41,641 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:41,641] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:41,675 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:41,675] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:33:54,653 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:33:54,653] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:07,692 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:34:07,692] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:20,397 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:34:20,396] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:20,608 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:34:20,607] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:26,671 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:34:26,671] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:34,041 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:34:34,040] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:47,469 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:34:47,468] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 304 Not Modified
+cvat_server  | 
+cvat_server  | 2025-04-11 07:34:54,782 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:34:54,782] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:09,372 DEBG 'uvicorn-0' stdout output:
+cvat_server  | [2025-04-11 07:35:09,372] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:13,749 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:13,749] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:15,631 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:15,631] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/data/meta?org=giaothong HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:15,720 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:15,720] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=update HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:15,819 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:15,819] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=delete HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:15,902 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:15,901] INFO:     10.1.6.47:0 - "PATCH /api/jobs/66/annotations?org=giaothong&action=create HTTP/1.0" 200 OK
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:15,957 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:15,957] INFO:     10.1.6.47:0 - "POST /api/events?org=giaothong HTTP/1.0" 201 Created
+cvat_server  | 
+cvat_server  | 2025-04-11 07:35:18,399 DEBG 'uvicorn-1' stdout output:
+cvat_server  | [2025-04-11 07:35:18,399] INFO:     172.18.0.5:0 - "GET /api/auth/rules HTTP/1.0" 200 OK
+cvat_server  | 

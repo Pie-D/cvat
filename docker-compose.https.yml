@@ -30,3 +30,8 @@ services:
 
 volumes:
   cvat_letsencrypt:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./data/cvat_letsencrypt
+     o: bind

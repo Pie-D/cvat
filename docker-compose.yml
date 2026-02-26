@@ -110,6 +110,7 @@ services:
       - cvat_data:/home/django/data
       - cvat_keys:/home/django/keys
       - cvat_logs:/home/django/logs
+      # - ./base.py:/home/django/cvat/settings/base.py
     networks:
       cvat:
         aliases:
@@ -250,6 +251,8 @@ services:
     restart: always
     depends_on:
       - cvat_server
+    ports:
+      - 17080:80
     labels:
       traefik.enable: "true"
       traefik.http.services.cvat-ui.loadbalancer.server.port: "80"
@@ -259,11 +262,13 @@ services:
       - cvat
 
   traefik:
-    image: traefik:v3.3
+    image: traefik:v3.6
+    group_add:
+      - "984"
     container_name: traefik
     restart: always
     ports:
-      - 8080:8080
+      - 8088:8080
       - 8090:8090
     environment:
       CVAT_HOST: ${CVAT_HOST:-localhost}
@@ -283,6 +288,7 @@ services:
       TRAEFIK_ACCESSLOG_FIELDS_NAMES_RequestProtocol: keep
       TRAEFIK_ACCESSLOG_FIELDS_NAMES_RouterName: keep
       TRAEFIK_ACCESSLOG_FIELDS_NAMES_StartUTC: keep
+      TRAEFIK_ENTRYPOINTS_web_HTTP_REDIRECTIONS_ENTRYPOINT_TO: webs
 
       TRAEFIK_LOG_FORMAT: json
       TRAEFIK_ENTRYPOINTS_web_ADDRESS: :8080
@@ -330,6 +336,11 @@ services:
     container_name: cvat_clickhouse
     image: clickhouse/clickhouse-server:23.11-alpine
     restart: always
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "100m"
+        max-file: "3"
     environment:
       <<: *clickhouse-env
     networks:
@@ -413,12 +424,48 @@ services:
 
 volumes:
   cvat_db:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_db
+     o: bind
   cvat_data:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_data
+     o: bind
   cvat_keys:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_keys
+     o: bind
   cvat_logs:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_logs
+     o: bind
   cvat_inmem_db:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_inmem_db
+     o: bind
   cvat_events_db:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_events_db
+     o: bind
   cvat_cache_db:
+   driver: local
+   driver_opts:
+     type: none
+     device: ./cvat_data/cvat_cache_db
+     o: bind
+
 
 networks:
   cvat:
